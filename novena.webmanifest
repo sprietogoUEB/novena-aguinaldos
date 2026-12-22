@@ -1,0 +1,15 @@
+{
+  "name": "Novena de Aguinaldos",
+  "short_name": "Novena",
+  "lang": "es-CO",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#102921",
+  "theme_color": "#102921",
+  "icons": [
+    { "src": "./assets/novena-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./assets/novena-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
